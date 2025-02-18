@@ -1,4 +1,4 @@
-# Welcome to $${\color{#6CDBC3}VitaPulse}$$ wiki!
+# Welcome to $${\color{#7ADAC3}VitaPulse}$$ wiki!
 ![logo1](https://github.com/user-attachments/assets/a5177175-c311-4102-9f3b-dca27e84c3f8)
 
 # 機能一覧
