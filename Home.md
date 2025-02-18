@@ -1,1 +1,1 @@
-Welcome to the teamC-logapp wiki!
+# Welcome VitaPulse wiki!
