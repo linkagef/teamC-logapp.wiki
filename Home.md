@@ -1,4 +1,5 @@
 # Welcome to $${\color{green}VitaPulse}$$ wiki!
+![logo1](https://github.com/user-attachments/assets/a5177175-c311-4102-9f3b-dca27e84c3f8)
 
 # 機能一覧
 ## [体調管理](https://github.com/linkagef/teamC-logapp/wiki/%E4%BD%93%E8%AA%BF%E7%AE%A1%E7%90%86)
